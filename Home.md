@@ -1,4 +1,4 @@
-Welcome to the C-Exercises wiki!
+# Welcome to the C-Exercises wiki!
 
 I den her repository har jeg lavede exercises for og genopfrisk minviden om C# og nogen andre vigtig ting.
 
